@@ -1,6 +1,6 @@
 # Deep Learning Experiments
 
-Hands-on deep learning work: notebooks I write while studying, and the small experiments behind posts on my Substack, The Meta Gradient.
+Hands-on deep learning work: notebooks I write while studying, and the small experiments behind posts on my Substack, [The Meta Gradient](https://vinodanbalagan.substack.com/).
 
 Right now the main thread is working through **[Deep Learning with PyTorch, 2nd Edition](https://github.com/deep-learning-with-pytorch/dlwpt-code-2e)** (Viehmann, Stevens, Antiga, Huang) chapter by chapter, doing the exercises myself rather than copying the reference code.
 
@@ -55,7 +55,7 @@ Reference code: [deep-learning-with-pytorch/dlwpt-code-2e](https://github.com/de
 - [Panoptic segmentation](https://www.linkedin.com/pulse/panoptic-segmentation-vinod-anbalagan-ramvc)
 - [From seeing reality to creating new worlds: ViT and diffusion](https://www.linkedin.com/pulse/ai-vision-saga-from-seeing-reality-creating-new-worlds-anbalagan-lqykc)
 
-New write-ups go to The Meta Gradient on Substack.
+New write-ups go to [The Meta Gradient](https://vinodanbalagan.substack.com/) on Substack.
 
 ---
 
