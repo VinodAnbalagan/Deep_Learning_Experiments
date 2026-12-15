@@ -12,6 +12,7 @@ Right now the main thread is working through **[Deep Learning with PyTorch, 2nd 
 
 | Folder | What's inside | Status |
 |---|---|---|
+| [`DLWPT_2e/`](DLWPT_2e) | **Full course built on the book**: one notebook per chapter, `exercises/` (TODO comments) + `solutions/` (runnable code), ★ extras beyond the book, a hypothesis-driven challenge per chapter | Part 1 ready |
 | [`Deep Learning with Pytorch/`](Deep%20Learning%20with%20Pytorch) | Book notebooks: tensors, real-world data as tensors (images, volumetric, tabular, time series, text), pretrained models incl. CycleGAN | In progress |
 | [`mnist_cnn/`](mnist_cnn) | CNN digit classifier: training curves, confusion matrix, conv1 activation maps, noise-robustness test | Done |
 | [`YOLO/`](YOLO) | Comparing YOLO versions on street, bus, person and nature scenes: speed vs accuracy | Done |
@@ -24,7 +25,7 @@ Right now the main thread is working through **[Deep Learning with PyTorch, 2nd 
 
 ## Deep Learning with PyTorch (2nd ed.): progress
 
-Reference code: [deep-learning-with-pytorch/dlwpt-code-2e](https://github.com/deep-learning-with-pytorch/dlwpt-code-2e). My own solutions to each chapter's exercises go here.
+Reference code: [deep-learning-with-pytorch/dlwpt-code-2e](https://github.com/deep-learning-with-pytorch/dlwpt-code-2e). I work through it as a single course in [`DLWPT_2e/`](DLWPT_2e) (see its README).
 
 **Part 1: Core PyTorch** (runs on a laptop)
 

@@ -1,0 +1,16 @@
+torch>=2.5
+torchvision>=0.20
+numpy
+pandas
+matplotlib
+scipy
+h5py
+imageio[ffmpeg]
+torchinfo
+tensorboard
+tqdm
+jupyterlab
+# optional: chapter 2 model-zoo demos
+transformers
+diffusers
+accelerate
